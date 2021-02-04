@@ -4,5 +4,5 @@
 
 Table of Contents
 - [🚗 Roadmap](https://github.com/stordahl/gatsby-snipcart-sanity/wiki/%F0%9F%9A%97--Roadmap--%F0%9F%97%BA%EF%B8%8F)
-- [🔌 Plugins]()
+- [🔌 Plugins](https://github.com/stordahl/gatsby-snipcart-sanity/wiki/%F0%9F%94%8C-Plugins)
 - [✏️ Contributors Guide]()
